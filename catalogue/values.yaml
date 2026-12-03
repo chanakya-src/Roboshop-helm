@@ -1,0 +1,8 @@
+configMap:
+  MONGO_URL: "mongodb://mongodb:27017/catalogue"
+  
+
+deployment:
+    replicaCount: 10
+    imageversion: 1.4.2
+    imageName: "chanakyasrc/mongodb"
