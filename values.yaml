@@ -1,0 +1,5 @@
+deployment:
+    replicaCount: 3
+
+    imageversion: 1.4.0 
+    imageName: "chanakyasrc/mongodb"
