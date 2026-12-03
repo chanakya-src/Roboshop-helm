@@ -5,4 +5,4 @@ configMap:
 deployment:
     replicaCount: 10
     imageversion: 1.4.2
-    imageName: "chanakyasrc/mongodb"
+    imageName: "chanakyasrc/catalogue"
